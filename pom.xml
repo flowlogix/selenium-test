@@ -67,7 +67,7 @@
       <dependency>
         <groupId>com.flowlogix</groupId>
         <artifactId>flowlogix-bom</artifactId>
-        <version>60</version>
+        <version>154</version>
         <scope>import</scope>
         <type>pom</type>
       </dependency>
